@@ -10,6 +10,9 @@ import androidx.core.view.WindowInsetsCompat;
 
 import com.nicholastrimble.vacationscheduler.R;
 
+import java.text.SimpleDateFormat;
+import java.util.Date;
+
 public class AddEditExcursionActivity extends AppCompatActivity {
     public static final String EXTRA_TITLE = "com.example.vacationscheduler.EXTRA_TITLE";
     public static final String EXTRA_DATE = "com.example.vacationscheduler.EXTRA_DATE";
@@ -37,36 +40,21 @@ public class AddEditExcursionActivity extends AppCompatActivity {
     }
 
     public void saveExcursion(View view) {
-        String title = editTitle.getText().toString().trim();
-        String date = editDate.getText().toString().trim();
-
-        if (title.isEmpty() || date.isEmpty()) {
-            Toast.makeText(this, "All fields are required", Toast.LENGTH_SHORT).show();
-            return;
-        }
-
-        // Validate date format
-        SimpleDateFormat sdf = new SimpleDateFormat("MM/dd/yyyy", Locale.US);
-        sdf.setLenient(false);
+        String vacationStartStr = getIntent().getStringExtra("VACATION_START");
+        String vacationEndStr = getIntent().getStringExtra("VACATION_END");
 
         try {
-            sdf.parse(date);
+            SimpleDateFormat sdf = new SimpleDateFormat("MM/dd/yyyy", Locale.US);
+            Date excursionDate = sdf.parse(date);
+            Date vacationStart = sdf.parse(vacationStartStr);
+            Date vacationEnd = sdf.parse(vacationEndStr);
+
+            if (excursionDate.before(vacationStart) || excursionDate.after(vacationEnd)) {
+                Toast.makeText(this, "Excursion must be within vacation dates", Toast.LENGTH_SHORT).show();
+                return;
+            }
         } catch (ParseException e) {
             Toast.makeText(this, "Invalid date format", Toast.LENGTH_SHORT).show();
             return;
         }
-
-        Intent data = new Intent();
-        data.putExtra(EXTRA_TITLE, title);
-        data.putExtra(EXTRA_DATE, date);
-
-        int id = getIntent().getIntExtra(EXTRA_ID, -1);
-        if (id != -1) data.putExtra(EXTRA_ID, id);
-
-        int vacationId = getIntent().getIntExtra(EXTRA_VACATION_ID, -1);
-        data.putExtra(EXTRA_VACATION_ID, vacationId);
-
-        setResult(RESULT_OK, data);
-        finish();
-    }
 }

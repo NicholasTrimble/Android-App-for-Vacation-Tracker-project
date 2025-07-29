@@ -93,4 +93,27 @@ public class VacationDetailActivity extends AppCompatActivity {
             finish();
         });
     }
+    private void loadExcursions(int vacationId) {
+        RecyclerView recyclerView = findViewById(R.id.recycler_view_excursions);
+        recyclerView.setLayoutManager(new LinearLayoutManager(this));
+        recyclerView.setHasFixedSize(true);
+
+        ExcursionAdapter adapter = new ExcursionAdapter();
+        recyclerView.setAdapter(adapter);
+
+        AppDatabase db = Room.databaseBuilder(getApplicationContext(),
+                AppDatabase.class, "vacation-db").allowMainThreadQueries().build();
+
+        List<Excursion> excursions = db.excursionDao().getExcursionsForVacation(vacationId);
+        adapter.setExcursions(excursions);
+
+        adapter.setOnItemClickListener(excursion -> {
+            Intent intent = new Intent(VacationDetailActivity.this, AddEditExcursionActivity.class);
+            intent.putExtra(AddEditExcursionActivity.EXTRA_ID, excursion.id);
+            intent.putExtra(AddEditExcursionActivity.EXTRA_TITLE, excursion.title);
+            intent.putExtra(AddEditExcursionActivity.EXTRA_DATE, excursion.date);
+            intent.putExtra(AddEditExcursionActivity.EXTRA_VACATION_ID, excursion.vacationId);
+            startActivityForResult(intent, EDIT_EXCURSION_REQUEST);
+        });
+    }
 }
