@@ -12,8 +12,16 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.VacationScheduler">
         <activity
-            android:name=".MainActivity"
-            android:exported="true">
+            android:name=".ui.VacationDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.VacationListActivity"
+            android:exported="false"
+            android:label="Vacation List Activity" />
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true"
+            android:label="Main Activity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
