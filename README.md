@@ -66,3 +66,5 @@ The signed APK was generated using Android Studio’s "Generate Signed APK" tool
 app/release/app-release.apk
 
 Screenshots of the signing process and the final APK are included in the submission, along with the full project files and Git history.
+Here is my git repository Link
+https://gitlab.com/wgu-gitlab-environment/student-repos/ntrimb10/d308-mobile-application-development-android.git
