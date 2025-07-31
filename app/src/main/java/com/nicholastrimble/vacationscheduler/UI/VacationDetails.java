@@ -1,18 +1,15 @@
-package com.nicholastrimble.vacationscheduler.ui;
+package com.nicholastrimble.vacationscheduler.UI;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
-import android.app.Activity;
 import android.app.AlarmManager;
 import android.app.DatePickerDialog;
 import android.app.PendingIntent;
 import android.content.Context;
 import android.content.Intent;
 import android.os.Bundle;
-import android.text.TextUtils;
-import android.util.Log;
 import android.view.Menu;
 import android.view.MenuItem;
 import android.view.View;
@@ -22,10 +19,9 @@ import android.widget.TextView;
 import android.widget.Toast;
 
 import com.google.android.material.floatingactionbutton.FloatingActionButton;
-import com.wgu.pa.R;
-import com.wgu.pa.database.Repository;
-import com.wgu.pa.entities.Excursion;
-import com.wgu.pa.entities.Vacation;
+import com.nicholastrimble.vacationscheduler.database.Repository;
+import com.nicholastrimble.vacationscheduler.entities.Excursion;
+import com.nicholastrimble.vacationscheduler.entities.Vacation;
 
 import java.text.ParseException;
 import java.text.SimpleDateFormat;

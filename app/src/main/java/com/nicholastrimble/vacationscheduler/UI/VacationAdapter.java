@@ -1,4 +1,4 @@
-package com.nicholastrimble.vacationscheduler.ui;
+package com.nicholastrimble.vacationscheduler.UI;
 
 import android.content.Context;
 import android.content.Intent;

@@ -1,4 +1,4 @@
-package com.nicholastrimble.vacationscheduler.ui;
+package com.nicholastrimble.vacationscheduler.UI;
 
 import android.content.Context;
 import android.content.Intent;
@@ -10,8 +10,8 @@ import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
-import com.wgu.pa.R;
-import com.wgu.pa.entities.Excursion;
+
+import com.nicholastrimble.vacationscheduler.entities.Excursion;
 
 import java.util.List;
 

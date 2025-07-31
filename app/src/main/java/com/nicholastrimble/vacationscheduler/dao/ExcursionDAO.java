@@ -7,7 +7,8 @@ import androidx.room.OnConflictStrategy;
 import androidx.room.Query;
 import androidx.room.Update;
 
-import com.wgu.pa.entities.Excursion;
+
+import com.nicholastrimble.vacationscheduler.entities.Excursion;
 
 import java.util.List;
 

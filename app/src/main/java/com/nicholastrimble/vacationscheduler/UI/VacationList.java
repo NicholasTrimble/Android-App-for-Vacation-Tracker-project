@@ -1,4 +1,4 @@
-package com.nicholastrimble.vacationscheduler.ui;
+package com.nicholastrimble.vacationscheduler.UI;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.recyclerview.widget.LinearLayoutManager;
@@ -7,22 +7,16 @@ import androidx.recyclerview.widget.RecyclerView;
 import android.content.Intent;
 import android.os.Bundle;
 import android.view.Menu;
-import android.view.MenuInflater;
 import android.view.MenuItem;
 import android.view.View;
 
 import com.google.android.material.floatingactionbutton.FloatingActionButton;
-import com.wgu.pa.R;
-import com.wgu.pa.database.Repository;
-import com.wgu.pa.entities.Excursion;
-import com.wgu.pa.entities.Vacation;
+import com.nicholastrimble.vacationscheduler.database.Repository;
+import com.nicholastrimble.vacationscheduler.entities.Excursion;
+import com.nicholastrimble.vacationscheduler.entities.Vacation;
 
-import java.text.ParseException;
-import java.text.SimpleDateFormat;
-import java.time.LocalDate;
-import java.util.Date;
+
 import java.util.List;
-import java.util.Locale;
 
 public class VacationList extends AppCompatActivity {
     private Repository repository;

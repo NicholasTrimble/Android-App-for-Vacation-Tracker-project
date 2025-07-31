@@ -6,10 +6,11 @@ import androidx.room.Database;
 import androidx.room.Room;
 import androidx.room.RoomDatabase;
 
-import com.wgu.pa.dao.ExcursionDAO;
-import com.wgu.pa.dao.VacationDAO;
-import com.wgu.pa.entities.Excursion;
-import com.wgu.pa.entities.Vacation;
+import com.nicholastrimble.vacationscheduler.dao.ExcursionDAO;
+import com.nicholastrimble.vacationscheduler.dao.VacationDAO;
+import com.nicholastrimble.vacationscheduler.entities.Excursion;
+import com.nicholastrimble.vacationscheduler.entities.Vacation;
+
 
 @Database(entities = {Vacation.class, Excursion.class}, version = 1, exportSchema = false)
 public abstract class VacationDatabaseBuilder extends RoomDatabase {

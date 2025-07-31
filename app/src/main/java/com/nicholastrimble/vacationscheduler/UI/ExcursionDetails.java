@@ -1,8 +1,6 @@
-package com.nicholastrimble.vacationscheduler.ui;
+package com.nicholastrimble.vacationscheduler.UI;
 
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.recyclerview.widget.LinearLayoutManager;
-import androidx.recyclerview.widget.RecyclerView;
 
 import android.app.AlarmManager;
 import android.app.DatePickerDialog;
@@ -18,14 +16,14 @@ import android.widget.EditText;
 import android.widget.TextView;
 import android.widget.Toast;
 
-import com.wgu.pa.R;
-import com.wgu.pa.database.Repository;
-import com.wgu.pa.entities.Excursion;
-import com.wgu.pa.entities.Vacation;
+
+import com.nicholastrimble.vacationscheduler.database.Repository;
+import com.nicholastrimble.vacationscheduler.entities.Excursion;
+import com.nicholastrimble.vacationscheduler.entities.Vacation;
+import com.nicholastrimble.vacationscheduler.UI.MyReceiver;
 
 import java.text.ParseException;
 import java.text.SimpleDateFormat;
-import java.util.ArrayList;
 import java.util.Calendar;
 import java.util.Date;
 import java.util.List;

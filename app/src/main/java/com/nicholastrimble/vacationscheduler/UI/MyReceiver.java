@@ -1,3 +1,7 @@
+package com.nicholastrimble.vacationscheduler.UI;
+
+
+
 import android.app.Notification;
 import android.app.NotificationChannel;
 import android.app.NotificationManager;
@@ -8,7 +12,6 @@ import android.widget.Toast;
 
 import androidx.core.app.NotificationCompat;
 
-import com.nicholastrimble.vacationscheduler.R;
 
 
 public class MyReceiver extends BroadcastReceiver {
