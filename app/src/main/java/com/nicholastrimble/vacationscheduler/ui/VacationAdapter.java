@@ -10,8 +10,8 @@ import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
-import com.wgu.pa.R;
-import com.wgu.pa.entities.Vacation;
+
+import com.nicholastrimble.vacationscheduler.entities.Vacation;
 
 import java.util.List;
 

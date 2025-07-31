@@ -13,8 +13,6 @@ import java.util.Random;
 
 public class MainActivity extends AppCompatActivity {
 
-//    public static Random rand = new Random();
-//    public static int numAlert = rand.nextInt(99999);
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
