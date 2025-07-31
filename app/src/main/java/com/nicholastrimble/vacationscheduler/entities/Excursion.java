@@ -1,6 +1,7 @@
 package com.nicholastrimble.vacationscheduler.entities;
 
 import androidx.room.Entity;
+<<<<<<< HEAD
 import androidx.room.PrimaryKey;
 
 @Entity(tableName = "excursions")
@@ -51,3 +52,24 @@ public class Excursion {
         this.excursionDate = excursionDate;
     }
 }
+=======
+import androidx.room.ForeignKey;
+import androidx.room.PrimaryKey;
+
+@Entity(foreignKeys = @ForeignKey(
+        entity = Vacation.class,
+        parentColumns = "id",
+        childColumns = "vacationId",
+        onDelete = ForeignKey.CASCADE
+))
+public class Excursion {
+    @PrimaryKey(autoGenerate = true)
+    public int id;
+
+    public int vacationId;
+
+    public String title;
+
+    public String date;
+}
+>>>>>>> 66c4918b0bb086b344e6febdbc1a0d367e71602b

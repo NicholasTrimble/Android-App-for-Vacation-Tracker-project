@@ -12,8 +12,15 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.VacationScheduler" >
         <activity
+<<<<<<< HEAD
             android:name=".ui.VacationList"
             android:label="Vacation List"
+=======
+            android:name=".ui.AddEditExcursionActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.VacationDetailActivity"
+>>>>>>> 66c4918b0bb086b344e6febdbc1a0d367e71602b
             android:exported="false" />
         <activity
             android:name=".ui.MainActivity"
