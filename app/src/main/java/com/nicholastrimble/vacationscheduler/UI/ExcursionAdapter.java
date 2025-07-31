@@ -11,6 +11,7 @@ import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
 
+import com.nicholastrimble.vacationscheduler.R;
 import com.nicholastrimble.vacationscheduler.entities.Excursion;
 
 import java.util.List;

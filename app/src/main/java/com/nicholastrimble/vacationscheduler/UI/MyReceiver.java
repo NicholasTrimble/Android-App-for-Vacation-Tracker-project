@@ -12,6 +12,7 @@ import android.widget.Toast;
 
 import androidx.core.app.NotificationCompat;
 
+import com.nicholastrimble.vacationscheduler.R;
 
 
 public class MyReceiver extends BroadcastReceiver {

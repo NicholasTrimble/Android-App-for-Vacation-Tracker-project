@@ -17,6 +17,7 @@ import android.widget.TextView;
 import android.widget.Toast;
 
 
+import com.nicholastrimble.vacationscheduler.R;
 import com.nicholastrimble.vacationscheduler.database.Repository;
 import com.nicholastrimble.vacationscheduler.entities.Excursion;
 import com.nicholastrimble.vacationscheduler.entities.Vacation;
