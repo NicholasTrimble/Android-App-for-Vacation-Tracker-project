@@ -7,7 +7,6 @@ import androidx.room.Room;
 import androidx.room.RoomDatabase;
 
 import com.nicholastrimble.vacationscheduler.dao.VacationDao;
-import com.nicholastrimble.vacationscheduler.entities.Vacation;
 
 @Database(entities = {Vacation.class}, version = 1)
 public abstract class VacationDatabase extends RoomDatabase {
